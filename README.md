@@ -342,27 +342,6 @@ Low-confidence records route to review, so there are no silent failures.
 
 ---
 
-## Contribution Snake
-
-<div align="center">
-
-![Snake animation](https://raw.githubusercontent.com/GauravWarke/GauravWarke/output/github-snake-dark.svg)
-
-</div>
-
----
-
-## Current Focus
-
-```yaml
-learning:   [Advanced ML, SAP Analytics Cloud, Cloud data platforms]
-building:   [AFL Recruitment Radar, Victorian healthcare dashboards]
-exploring:  [RAG and AI-agent experiments, LLM-assisted analytics]
-open_to:    [Graduate roles: Data Analytics, BI, FinTech, Supply Chain, Product Analytics]
-```
-
----
-
 ## Connect
 
 <div align="center">

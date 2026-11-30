@@ -33,7 +33,7 @@ I'm a **Business & Data Analyst** with a **Computer Engineering** foundation, no
 
 - **Analytics & BI** — Power BI, Tableau, SQL and Python for extraction, cleaning and reporting
 - **Applied AI/ML** — churn scoring, forecasting, NLP/OCR, tuned to real business cost
-- **Full-stack data products** — hand-built, interactive open-data dashboards
+- **Data products** — interactive dashboards on open finance, sports and health data
 - **Agile delivery** — Jira, Confluence, stakeholder interviews to user stories
 - **Product & decision mindset** — plain-English takeaways first, so non-technical stakeholders can act
 
@@ -55,7 +55,7 @@ I'm a **Business & Data Analyst** with a **Computer Engineering** foundation, no
 ![Power BI](https://img.shields.io/badge/Power_BI-8B5CF6?style=flat-square&logo=powerbi&logoColor=white)
 ![Tableau](https://img.shields.io/badge/Tableau-4F46E5?style=flat-square&logo=tableau&logoColor=white)
 ![SAP Analytics Cloud](https://img.shields.io/badge/SAP_Analytics_Cloud-6D28D9?style=flat-square&logo=sap&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-7C3AED?style=flat-square&logo=threedotjs&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-7C3AED?style=flat-square&logo=streamlit&logoColor=white)
 
 **Databases · Cloud · Tooling**
 
@@ -68,17 +68,85 @@ I'm a **Business & Data Analyst** with a **Computer Engineering** foundation, no
 
 ## AI / ML Expertise
 
-| Domain | Proficiency | Details |
+| Area | What I've used | Where to see it |
 | :--- | :--- | :--- |
-| **Predictive ML / Classification** | Advanced | XGBoost, Logistic Regression, feature engineering, precision-recall threshold tuning |
-| **Time-Series Forecasting** | Advanced | Holt-Winters, seasonal decomposition, demand & supply-risk modelling |
-| **NLP & OCR** | Proficient | TF-IDF text classification, document extraction and auto-categorisation |
-| **Analytics & BI** | Advanced | Power BI, Tableau, SAP Analytics Cloud, KPI modelling, decision dashboards |
-| **Data Engineering** | Proficient | Python / SQL pipelines, ETL, reproducible & audit-ready datasets |
+| **Classification** | XGBoost, logistic regression, precision-recall threshold tuning | Churn & Revenue-Risk Platform |
+| **Regression modelling** | Multiple, Poisson and binomial regression | Signal Room |
+| **Time-series forecasting** | Holt-Winters, seasonal decomposition | Demand & Supply-Risk Forecasting |
+| **NLP & OCR** | TF-IDF text classification, receipt extraction | Expense-Reconciliation Engine |
+| **Analytics & BI** | Power BI, Tableau, Streamlit, SAP Analytics Cloud | All projects |
+| **Data engineering** | Python / SQL pipelines, ETL, reproducible datasets | All projects |
 
 ---
 
 ## Featured Projects
+
+> All portfolio projects use public or synthetic data. Impact figures below describe what each tool is designed to do, not results from a live business.
+
+### Recent
+
+<details open>
+<summary><b>Signal Room — Market-Risk Decision Dashboards</b></summary>
+<br/>
+
+Five market-risk analytics projects on stock and ETF data, combined into one live dashboard site.
+
+| Attribute | Detail |
+| :--- | :--- |
+| **Stack** | Python · yfinance · statsmodels · GitHub Pages |
+| **Methods** | Multiple regression (continuous), Poisson regression (counts), binomial regression (decisions) |
+| **Data** | Public market data via yfinance, refresh automated so numbers don't drift |
+| **Output** | Landing page with key metrics, one detail page per project |
+| **Repository** | [GauravWarke/Signal-Room](https://github.com/GauravWarke/Signal-Room) |
+
+Builds on the open-source [marivrnina/Financial-Analytics](https://github.com/marivrnina/Financial-Analytics) repo, credited in the project.
+
+</details>
+
+<details>
+<summary><b>F1 Analytics Portfolio</b></summary>
+<br/>
+
+Formula 1 race data turned into analysis tools, all built on one shared data layer.
+
+| Attribute | Detail |
+| :--- | :--- |
+| **Stack** | Python · FastF1 · pytest · GitHub Actions CI |
+| **Projects** | Race data dashboard · AI driver coach · automated race summariser · race outcome predictor · F1 knowledge chatbot (text-to-SQL) |
+| **Structure** | One repo, shared `FastF1` data layer, tested in CI |
+| **Repository** | [GauravWarke/f1-analytics-portfolio](https://github.com/GauravWarke/f1-analytics-portfolio) |
+
+</details>
+
+<details>
+<summary><b>AFL Recruitment Radar</b> &nbsp;<code>In progress</code></summary>
+<br/>
+
+Finding overlooked AFL midfielders from 2015–2025 player data.
+
+| Attribute | Detail |
+| :--- | :--- |
+| **Stack** | R (fitzRoy) · Python · Power BI |
+| **Question** | Which midfielders produce more than their profile and selection suggest? |
+| **Output** | A one-page Power BI decision view for list managers |
+
+</details>
+
+<details>
+<summary><b>Victorian Healthcare Dashboards</b> &nbsp;<code>In progress</code></summary>
+<br/>
+
+Dashboards for Victorian medical centres, built on published research and government health data.
+
+| Attribute | Detail |
+| :--- | :--- |
+| **Stack** | Python · SQL · Streamlit · Plotly 3D |
+| **Dashboards** | BrainMap Vic (dementia referrals) · antibiotic prescribing review |
+| **Data** | Research papers and public health sources; synthetic data only where derived from that evidence |
+
+</details>
+
+### Earlier
 
 <details>
 <summary><b>Churn & Revenue-Risk Platform</b></summary>
@@ -91,8 +159,8 @@ Merchant-level churn scoring ranked by revenue at risk, so retention effort land
 | **Stack** | Python · XGBoost · scikit-learn · SQL · Power BI |
 | **Scale** | Full customer book scored and ranked by ARR at risk |
 | **Performance** | PR-threshold tuned to minimise false-positive outreach cost |
-| **Security** | Leakage-safe temporal splits · reproducible pipeline |
-| **Impact** | Flags at-risk revenue ~30 days before predicted churn |
+| **Reliability** | Leakage-safe time-based splits · reproducible pipeline |
+| **Purpose** | Flag at-risk revenue early enough for retention teams to act |
 | **Repository** | [GauravWarke/churn-revenue-risk-platform](https://github.com/GauravWarke/churn-revenue-risk-platform) |
 
 Ranks every account by *how much money is at risk*, not just churn probability, and pipes the register into an interactive dashboard.
@@ -110,8 +178,8 @@ A single source of truth that unifies marketing, orders, and ad-spend into one w
 | **Stack** | Python · Pandas · Power BI · Excel |
 | **Scale** | Multi-channel marketing + orders + spend, unified weekly |
 | **Performance** | Faster, automated reporting cycle in place of a manual one |
-| **Security** | Shared KPI definitions · single source of truth |
-| **Impact** | Surfaces leading conversion signals, not just lagging totals |
+| **Controls** | Shared KPI definitions · single source of truth |
+| **Purpose** | Show leading conversion signals, not just lagging totals |
 | **Repository** | [GauravWarke/market-performance-intelligence](https://github.com/GauravWarke/market-performance-intelligence) |
 
 Automated a previously manual, brittle refresh path and aligned KPI definitions across teams.
@@ -129,8 +197,8 @@ Per-SKU demand forecasting with safety stock and reorder points, shifting operat
 | **Stack** | Python · R · statsmodels · Holt-Winters |
 | **Scale** | Per-SKU demand, safety stock, reorder points |
 | **Performance** | Confidence-interval forecasts · seasonal decomposition |
-| **Security** | Risk-indicator flags before stockout / SLA breach |
-| **Impact** | Reduces holding cost and stockout exposure |
+| **Controls** | Risk-indicator flags before stockout / SLA breach |
+| **Purpose** | Cut holding cost and stockout exposure |
 | **Repository** | [GauravWarke/demand-supply-risk-forecasting](https://github.com/GauravWarke/demand-supply-risk-forecasting) |
 
 Quantifies uncertainty instead of hiding it, so ops teams get lead time to act.
@@ -148,8 +216,8 @@ OCR + NLP pipeline that reads heterogeneous receipts and files them into an audi
 | **Stack** | Python · OCR · NLP (TF-IDF) · MongoDB |
 | **Scale** | Heterogeneous receipt images → structured ledger |
 | **Performance** | Confidence-scored auto-classification |
-| **Security** | Audit-ready, append-only dataset · human review queue |
-| **Impact** | Eliminates manual re-keying; close time from days to minutes |
+| **Controls** | Audit-ready, append-only dataset · human review queue |
+| **Purpose** | Remove manual re-keying of receipts |
 | **Repository** | [GauravWarke/expense-reconciliation-engine](https://github.com/GauravWarke/expense-reconciliation-engine) |
 
 Low-confidence records route to review, so there are no silent failures.
@@ -214,8 +282,8 @@ Low-confidence records route to review, so there are no silent failures.
 | **Academic standing** | B.E. Computer Engineering, CGPA **9.36 / 10** (University of Mumbai) |
 | **Research** | First-author paper published at **IC-ICN 2025** (international conference) |
 | **Applied impact** *(idigitalxp)* | Reduced reporting cycle time ~30% and lifted lead conversion ~10%; automated reporting workflows |
-| **Interactive data portfolio** | 4 production dashboards on real Australian open data (ABS · Dept of Finance · Grants Commission) |
-| **End-to-end ownership** | Pipeline, model and dashboard all built by one person, no hand-offs |
+| **Interactive data portfolio** | 4 dashboards on Australian open data (ABS · Dept of Finance · Grants Commission) |
+| **End-to-end ownership** | Built pipeline, model and dashboard for each project |
 
 </div>
 
@@ -256,7 +324,7 @@ Low-confidence records route to review, so there are no silent failures.
 <div align="center">
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=GauravWarke&show_icons=true&hide_border=true&title_color=8B5CF6&icon_color=A855F7&text_color=C9D1D9&bg_color=0D1117" />
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=GauravWarke&hide_border=true&background=0D1117&stroke=8B5CF6&ring=A855F7&fire=8B5CF6&currStreakLabel=8B5CF6&sideNums=C9D1D9&currStreakNum=C9D1D9&dates=8B949E&sideLabels=C9D1D9" />
+<img height="165" src="https://streak-stats.demolab.com/?user=GauravWarke&hide_border=true&background=0D1117&stroke=8B5CF6&ring=A855F7&fire=8B5CF6&currStreakLabel=8B5CF6&sideNums=C9D1D9&currStreakNum=C9D1D9&dates=8B949E&sideLabels=C9D1D9" />
 
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GauravWarke&layout=compact&hide_border=true&title_color=8B5CF6&text_color=C9D1D9&bg_color=0D1117&langs_count=8" />
 
@@ -288,8 +356,8 @@ Low-confidence records route to review, so there are no silent failures.
 
 ```yaml
 learning:   [Advanced ML, SAP Analytics Cloud, Cloud data platforms]
-building:   [Interactive open-data dashboards, End-to-end analytics products]
-exploring:  [LLM-assisted analytics, Real-time data pipelines]
+building:   [AFL Recruitment Radar, Victorian healthcare dashboards]
+exploring:  [RAG and AI-agent experiments, LLM-assisted analytics]
 open_to:    [Graduate roles: Data Analytics, BI, FinTech, Supply Chain, Product Analytics]
 ```
 
@@ -310,7 +378,7 @@ open_to:    [Graduate roles: Data Analytics, BI, FinTech, Supply Chain, Product 
 
 <div align="center">
 
-*"I build the model, the pipeline, and the dashboard myself. No hand-offs, no black boxes."*
+*"From raw data to a decision someone can act on — and every step explained."*
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,50:6366F1,100:8B5CF6&height=120&section=footer&reload=2" width="100%"/>
 
